@@ -1,23 +1,16 @@
 # Abhinav Jha
 
-React Native Lead. 8 years. 10+ apps in production. Remote.
+React Native Lead · 8 years · Remote · I build products that ship. AI is my co-pilot.
 
-I build products that ship. AI is my co-pilot.
+## Builds
 
-## What I ship
+| Project | What it is | Links |
+|---|---|---|
+| **heartlock** | A frozen `heart.lock` for every project: what, why, whom. | [Site](https://heart.zcurv.com) · [npm](https://www.npmjs.com/package/heartlock) · [Repo](https://github.com/abhinav-official/heart) |
+| **drop** | File sharing with a 6-letter code. No accounts. Files delete in 24 hours. | [Live](https://drop.zcurv.com) |
+| **Content Engine** | Two faceless YouTube channels, one video a day each. Interval (film essays) and Mavi (psychology). | [Interval](https://www.youtube.com/@interval) · [Mavi](https://www.youtube.com/@mavi) |
+| **zcurv.com** | Home base for everything above. | [zcurv.com](https://zcurv.com) |
 
-- **heartlock**: Give every app a heart. Open source. `npm i heartlock` · [heart.zcurv.com](https://heart.zcurv.com)
-- **drop**: File sharing with a 6-letter code. No accounts. Files delete in 24 hours. [drop.zcurv.com](https://drop.zcurv.com)
-- **Content Engine**: Two faceless YouTube channels, one video a day each. Interval (film essays) and Mavi (psychology).
-- **zcurv.com**: My home on the web.
+## Stack
 
-## What I do
-
-- React Native, React, TypeScript, Node, Python
-- Mobile architecture and team leadership
-- LLM products, shipped to production
-
-## Find me
-
-- Site: [zcurv.com](https://zcurv.com)
-- LinkedIn: [linkedin.com/in/abhinav-3](https://linkedin.com/in/abhinav-3)
+React Native · TypeScript · React · Node · Python · LLM products in production
